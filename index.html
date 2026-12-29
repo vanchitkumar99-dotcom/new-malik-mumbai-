@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MUMBAI MALIK | Official Telegram Channel</title>
+
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- ========================================== -->
+    <!-- Meta Pixel Code Here                       -->
+    <!-- Paste your Facebook/Meta Pixel base code   -->
+    <!-- directly below this comment block.         -->
+    <!-- Example:                                   -->
+    <!-- <script>                                   -->
+    <!--   !function(f,b,e,v,n,t,s)...              -->
+    <!--   fbq('init', 'YOUR_PIXEL_ID');            -->
+    <!--   fbq('track', 'PageView');                -->
+    <!-- </script>                                  -->
+    <!-- ========================================== -->
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #070D0B;
+            color: #F9FAFB;
+            min-height: 100vh;
+            margin: 0;
+            overflow-x: hidden;
+            position: relative;
+            font-family: 'Inter', sans-serif;
+            background-image:
+                radial-gradient(circle at 12% 18%, rgba(16, 185, 129, 0.20) 0%, rgba(4, 120, 87, 0.08) 32%, transparent 62%),
+                radial-gradient(circle at 88% 82%, rgba(45, 212, 191, 0.14) 0%, rgba(4, 120, 87, 0.06) 35%, transparent 65%),
+                radial-gradient(circle at 50% 50%, rgba(16, 185, 129, 0.04) 0%, transparent 70%);
+        }
+
+        /* Floating organic translucent glass shapes in the background */
+        .bg-blob {
+            position: fixed;
+            pointer-events: none;
+            z-index: 0;
+            background: linear-gradient(135deg, rgba(16, 185, 129, 0.08) 0%, rgba(45, 212, 191, 0.02) 100%);
+            border: 1px solid rgba(52, 211, 153, 0.14);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+        }
+
+        .bg-blob-1 {
+            width: 150px;
+            height: 220px;
+            left: -38px;
+            top: 22%;
+            border-radius: 42% 58% 65% 35% / 45% 40% 60% 55%;
+            transform: rotate(-18deg);
+            animation: driftA 14s ease-in-out infinite;
+        }
+
+        .bg-blob-2 {
+            width: 105px;
+            height: 155px;
+            right: -18px;
+            top: 12%;
+            border-radius: 58% 42% 48% 52% / 55% 60% 40% 45%;
+            transform: rotate(12deg);
+            animation: driftB 16s ease-in-out infinite;
+        }
+
+        .bg-blob-3 {
+            width: 175px;
+            height: 255px;
+            right: 4%;
+            bottom: 4%;
+            border-radius: 48% 52% 40% 60% / 58% 42% 58% 42%;
+            transform: rotate(-10deg);
+            animation: driftC 18s ease-in-out infinite;
+        }
+
+        @keyframes driftA {
+            0%, 100% { transform: translateY(0px) rotate(-18deg); }
+            50% { transform: translateY(-18px) rotate(-12deg); }
+        }
+
+        @keyframes driftB {
+            0%, 100% { transform: translateY(0px) rotate(12deg); }
+            50% { transform: translateY(16px) rotate(6deg); }
+        }
+
+        @keyframes driftC {
+            0%, 100% { transform: translateY(0px) rotate(-10deg); }
+            50% { transform: translateY(-14px) rotate(-4deg); }
+        }
+
+        /* Centered Glassmorphic Main Card */
+        .main-card {
+            width: 92%;
+            max-width: 420px;
+            border-radius: 28px;
+            background: rgba(13, 23, 20, 0.85);
+            border: 1px solid rgba(16, 185, 129, 0.22);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            box-shadow:
+                0 24px 60px rgba(0, 0, 0, 0.65),
+                0 0 0 1px rgba(255, 255, 255, 0.03) inset,
+                0 0 40px rgba(16, 185, 129, 0.07);
+        }
+
+        /* Glowing Emerald/Mint Circular Avatar Ring */
+        .avatar-ring {
+            width: 108px;
+            height: 108px;
+            border-radius: 9999px;
+            padding: 3px;
+            background: linear-gradient(135deg, #34D399 0%, #10B981 50%, #2DD4BF 100%);
+            box-shadow:
+                0 0 22px rgba(16, 185, 129, 0.55),
+                0 0 44px rgba(45, 212, 191, 0.25);
+        }
+
+        .avatar-inner-ring {
+            width: 100%;
+            height: 100%;
+            border-radius: 9999px;
+            padding: 2.5px;
+            background: #FFFFFF;
+            overflow: hidden;
+        }
+
+        /* Two-column Feature Box */
+        .feature-box {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            transition: border-color 0.2s ease, background-color 0.2s ease;
+        }
+
+        .feature-box:hover {
+            border-color: rgba(52, 211, 153, 0.3);
+            background: rgba(16, 185, 129, 0.05);
+        }
+
+        /* Countdown Window Box */
+        .countdown-box {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+        }
+
+        /* Primary Emerald-to-Teal Gradient CTA Button */
+        .cta-btn {
+            border-radius: 16px;
+            padding: 18px 20px;
+            background: linear-gradient(90deg, #059669 0%, #10B981 50%, #2DD4BF 100%);
+            box-shadow:
+                0 10px 28px rgba(16, 185, 129, 0.35),
+                0 0 20px rgba(45, 212, 191, 0.2);
+            transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+        }
+
+        .cta-btn:hover {
+            transform: translateY(-2px);
+            filter: brightness(1.06);
+            box-shadow:
+                0 14px 34px rgba(16, 185, 129, 0.5),
+                0 0 28px rgba(45, 212, 191, 0.35);
+        }
+
+        .cta-btn:active {
+            transform: translateY(0px) scale(0.98);
+        }
+
+        /* Tabular numerals for steady countdown digits */
+        .tabular-nums {
+            font-variant-numeric: tabular-nums;
+        }
+    </style>
+</head>
+<body class="flex items-center justify-center p-4 sm:p-6">
+
+    <!-- Subtle Floating Translucent Organic Glass Shapes -->
+    <div class="bg-blob bg-blob-1" aria-hidden="true"></div>
+    <div class="bg-blob bg-blob-2" aria-hidden="true"></div>
+    <div class="bg-blob bg-blob-3" aria-hidden="true"></div>
+
+    <!-- Centered Main Glassmorphic Card -->
+    <main class="main-card relative z-10 px-6 py-9 sm:px-8 sm:py-10 text-center">
+
+        <!-- 1. Circular Profile Avatar with Glowing Emerald/Mint Outer Ring & White Inner Ring -->
+        <div class="flex justify-center mb-6">
+            <div class="avatar-ring">
+                <div class="avatar-inner-ring">
+                    <!-- Replace the src URL below with your own profile image URL -->
+                    <img
+                        src="https://placehold.co/240x240/0A1612/34D399?text=MM"
+                        alt="Mumbai Malik Official Avatar"
+                        onerror="this.src='https://placehold.co/240x240/070D0B/10B981?text=MM'"
+                        class="w-full h-full object-cover rounded-full"
+                    >
+                </div>
+            </div>
+        </div>
+
+        <!-- 2. Heading Area -->
+        <div class="mb-7">
+            <p class="font-display text-[11px] sm:text-xs font-bold uppercase tracking-[0.22em] text-slate-300/90 mb-2">
+                WELCOME TO
+            </p>
+            <h1 class="font-display text-[28px] sm:text-[32px] font-black uppercase tracking-[-0.02em] leading-none text-white mb-3">
+                MUMBAI MALIK
+            </h1>
+            <p class="text-[13.5px] sm:text-[14px] text-[#9CA3AF] leading-relaxed max-w-[290px] mx-auto">
+                Join the official Mumbai Malik Telegram channel and stay connected.
+            </p>
+        </div>
+
+        <!-- 3. Two-Column Feature Row -->
+        <div class="grid grid-cols-2 gap-3 mb-4">
+            <!-- Left Box: Official Channel -->
+            <div class="feature-box py-3.5 px-3 flex flex-col items-center justify-center gap-1.5">
+                <svg class="w-4 h-4 text-[#10B981]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3zm-1 14.5l-3.5-3.5 1.41-1.41L11 13.67l4.59-4.59L17 10.5l-6 6z"/>
+                </svg>
+                <span class="text-[12px] sm:text-[12.5px] font-semibold text-slate-100">Official Channel</span>
+            </div>
+
+            <!-- Right Box: Quick Join Request -->
+            <div class="feature-box py-3.5 px-3 flex flex-col items-center justify-center gap-1.5">
+                <svg class="w-4 h-4 text-[#34D399]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/>
+                </svg>
+                <span class="text-[12px] sm:text-[12.5px] font-semibold text-slate-100">Quick Join Request</span>
+            </div>
+        </div>
+
+        <!-- 4. Join Window Countdown Box -->
+        <div class="countdown-box w-full py-4 px-5 mb-5 flex items-center justify-center gap-3">
+            <span class="text-[11px] sm:text-[12px] font-bold uppercase tracking-[0.14em] text-slate-300/80">
+                JOIN WINDOW
+            </span>
+            <span id="countdown-timer" class="font-display text-[22px] sm:text-[24px] font-extrabold text-[#34D399] tabular-nums leading-none">
+                08:42
+            </span>
+        </div>
+
+        <!-- 5. Primary CTA Button -->
+        <a
+            href="https://t.me/+-TXqIStm-VBhOTA1"
+            target="_blank"
+            rel="noopener noreferrer"
+            onclick="handleCtaClick(event)"
+            class="cta-btn w-full flex items-center justify-center gap-3 text-white font-display font-extrabold text-[15px] sm:text-[16px] uppercase tracking-[0.04em] cursor-pointer select-none"
+        >
+            <!-- White circular badge with emerald Telegram paper-plane icon -->
+            <span class="w-7 h-7 rounded-full bg-white flex items-center justify-center shrink-0 shadow-sm">
+                <svg class="w-4 h-4 text-[#059669] -ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M21.94 3.46a1 1 0 0 0-1.08-.15L2.45 10.61a1 1 0 0 0 .06 1.88l4.75 1.58 1.84 5.56a1 1 0 0 0 1.63.44l2.7-2.46 4.71 3.46a1 1 0 0 0 1.56-.59l3.1-15.86a1 1 0 0 0-.86-1.16zM9.2 13.73l8.18-5.13-6.48 6.42-.26 2.91-1.44-4.2z"/>
+                </svg>
+            </span>
+            <span>JOIN CHANNEL FREE</span>
+        </a>
+
+        <!-- 6. Footer Badge -->
+        <div class="mt-6 flex items-center justify-center gap-1.5 text-[10.5px] font-semibold uppercase tracking-[0.18em] text-slate-400/80">
+            <svg class="w-3.5 h-3.5 text-slate-400/80" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1s3.1 1.39 3.1 3.1v2z"/>
+            </svg>
+            <span>SECURE CONNECTION</span>
+        </div>
+
+    </main>
+
+    <!-- Scripts: Meta Pixel Safe Tracking & Live Countdown Timer -->
+    <script>
+        /**
+         * Safely triggers Meta Pixel 'Subscribe' event on CTA click.
+         */
+        function handleCtaClick() {
+            try {
+                if (typeof fbq === 'function') {
+                    fbq('track', 'Subscribe');
+                }
+            } catch (err) {
+                console.warn('Meta Pixel event skipped:', err);
+            }
+        }
+
+        /**
+         * Live counting-down timer starting at 08:42 (522 seconds).
+         */
+        function startJoinWindowTimer(startSeconds) {
+            const timerEl = document.getElementById('countdown-timer');
+            if (!timerEl) return;
+
+            let remaining = startSeconds;
+
+            function updateDisplay() {
+                const mins = Math.floor(remaining / 60);
+                const secs = remaining % 60;
+                timerEl.textContent =
+                    String(mins).padStart(2, '0') + ':' + String(secs).padStart(2, '0');
+            }
+
+            updateDisplay();
+            setInterval(function () {
+                remaining -= 1;
+                if (remaining < 0) {
+                    remaining = startSeconds;
+                }
+                updateDisplay();
+            }, 1000);
+        }
+
+        document.addEventListener('DOMContentLoaded', function () {
+            startJoinWindowTimer(8 * 60 + 42); // 08:42
+        });
+    </script>
+</body>
+</html>
