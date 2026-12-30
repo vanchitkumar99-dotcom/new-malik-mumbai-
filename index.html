@@ -203,28 +203,7 @@
             font-variant-numeric: tabular-nums;
         }
     </style>
-<style id="reference-blue-redesign">
-html{min-height:100%;overflow-x:hidden}
-body{min-height:100vh!important;overflow-x:hidden!important;background:radial-gradient(ellipse at 18% 8%,#142b49 0%,transparent 43%),linear-gradient(135deg,#050b14 0%,#0b1728 52%,#101d31 100%)!important;color:#edf4ff!important;position:relative}
-body:before,body:after{content:"";position:fixed;z-index:0;pointer-events:none;border-radius:50%;filter:blur(65px);opacity:.62;animation:mmGlow 13s ease-in-out infinite alternate}
-body:before{width:340px;height:340px;left:-110px;top:-100px;background:#12618e}
-body:after{width:390px;height:390px;right:-130px;bottom:-150px;background:#183c68;animation-delay:-5s}
-@keyframes mmGlow{to{transform:translate3d(55px,42px,0) scale(1.12)}}
-.main-card{width:min(100%,430px)!important;max-width:430px!important;position:relative;z-index:2;background:rgba(13,27,46,.88)!important;border:1px solid rgba(112,165,213,.24)!important;border-radius:32px!important;backdrop-filter:blur(24px)!important;-webkit-backdrop-filter:blur(24px)!important;box-shadow:0 28px 90px rgba(0,0,0,.48),inset 0 1px 0 rgba(255,255,255,.08)!important}
-.avatar-ring{position:relative!important;isolation:isolate;background:transparent!important;box-shadow:none!important;padding:0!important}
-.avatar-ring:before{content:"";position:absolute;inset:-5px;border-radius:50%;z-index:-1;background:conic-gradient(from 0deg,#fff,#50bff2,#1688c7,#d9f5ff,#fff);animation:mmSpin 3s linear infinite;filter:drop-shadow(0 0 14px rgba(44,166,224,.42))}
-@keyframes mmSpin{to{transform:rotate(360deg)}}
-.avatar-inner-ring{background:#101d31!important;padding:4px!important}
-.feature-box,.countdown-box{background:rgba(15,31,51,.86)!important;border:1px solid rgba(112,165,213,.22)!important;border-radius:16px!important}
-.feature-box:hover{border-color:rgba(80,174,239,.55)!important;background:rgba(25,66,99,.35)!important}
-.cta-btn{min-height:70px!important;border-radius:16px!important;background:linear-gradient(100deg,#087fca 0%,#20b6ed 52%,#087fca 100%)!important;background-size:200% 100%!important;box-shadow:0 14px 32px rgba(24,145,202,.36),inset 0 1px 0 rgba(255,255,255,.3)!important;transition:transform .2s,box-shadow .2s,background-position .35s!important}
-.cta-btn:hover{transform:translateY(-3px)!important;background-position:100% 0!important;filter:none!important;box-shadow:0 18px 38px rgba(24,145,202,.44),inset 0 1px 0 rgba(255,255,255,.35)!important}
-.cta-btn:active{transform:translateY(0) scale(.985)!important}
-.countdown-box{border-color:rgba(112,165,213,.25)!important;background:rgba(30,48,70,.78)!important}
-#countdown-timer{color:#7dd3fc!important}
-@media(max-height:720px){body{overflow-y:auto!important}.main-card{padding:1.5rem!important}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
-</style>
+
 </head>
 <body class="flex items-center justify-center p-4 sm:p-6">
 
@@ -362,7 +341,7 @@ body:after{width:390px;height:390px;right:-130px;bottom:-150px;background:#183c6
         }
 
         document.addEventListener('DOMContentLoaded', function () {
-            startJoinWindowTimer(10 * 60); // 10:00
+            startJoinWindowTimer(8 * 60 + 42); // 08:42
         });
     </script>
 </body>
